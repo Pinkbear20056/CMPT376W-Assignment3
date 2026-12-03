@@ -1,10 +1,10 @@
 # LogLens - CSV Log Record Counter
 
-LogLens is a local, command-line Python tool that counts records in CSV log files. It allows users to count all records or filter records by log level (INFO, WARN or ERROR).
+LogLens is a local, command-line Python tool that counts records in CSV log files. It allows users to count all records or filter records by log level (`INFO`, `WARN` or `ERROR`).
 
 This tool is designed for undergraduate computing students and new technical interns who are familiar with basic CSV files and terminal usage.
 
-LogLens reads CSV log file without repairing, rewriting or modifying original data. It does not transmit or upload data outside the user's computer.
+LogLens reads CSV log files without repairing, rewriting or modifying the original data. It does not transmit or upload data outside the user's computer. It does not diagnose system failures.
 
 ## Requirements
 
@@ -14,7 +14,7 @@ Before using LogLens, ensure that you have:
 - A terminal or command-line tool to run Python commands.
 - A CSV log file containing the required columns: `timestamp`, `level` and `message`.
 
-LogLens uses only Python standard library. No pip install or third-party dependencies are needed.
+LogLens uses only the Python standard library. No pip install or third-party dependencies are required.
 
 ## Get Started
 
@@ -23,7 +23,7 @@ Follow these steps to download and run LogLens:
 1. **Download the project:** On the GitHub repository page, click **Code -> Download ZIP**.
 2. **Extract the files:** Unzip the downloaded file to a folder on your computer.
 3. **Open a terminal:** Navigate to the extracted project folder containing `loglens.py`.
-4. **Run LogLens:** Enter the following command to text counting Error records in the included sample CSV file:
+4. **Run LogLens:** Run the following command to count `Error` records in the included sample CSV file:
 
    ```bash
    python loglens.py --file data/sample_logs.csv --level ERROR
@@ -41,7 +41,7 @@ For detailed setup instructions, see the [Installation Guide](docs/INSTALL.md).
 
 ## How to Use
 
-Make sure run the following commands from the directory containing `loglens.py`.
+Make sure to run the following commands from the directory containing `loglens.py`.
 
 ### Count All Records
 
@@ -59,7 +59,7 @@ Records matching ALL: 6
 
 ### Count Records by Log Level
 
-To count records with a specific log level, use the `--level` option. For example, to count ERROR records:
+To count records with a specific log level, use the `--level` option. For example, to count `ERROR` records:
 
 ```bash
 python loglens.py --file data/sample_logs.csv --level ERROR
@@ -84,18 +84,12 @@ To view the available commands and options, run:
 python loglens.py --help
 ```
 
-or
-
-```bash
-python loglens.py -h
-```
-
 ## Questions and Support
 
-If you encounter problems while downloading LogLens, check the [Installation Guide](docs/INSTALL.md) for detailed seetup instructions.
+If you encounter problems while setting up or using LogLens, check the [Installation Guide](docs/INSTALL.md) for detailed setup instructions.
 
 If the problem persists, open an issue in the GitHub repository's **Issues** tab. When reporting an issue, include:
-- A brief description you encounted.
+- A brief description of the problem you encountered.
 - The command you ran.
 - Any error messages you received.
 - A minimal example, if needed, with sensitive information removed.
