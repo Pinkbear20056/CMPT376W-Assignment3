@@ -1,6 +1,10 @@
-# LogLens - find all your log problems fast
+# LogLens - CSV Log Record Counter
 
-LogLens is a really simple program that tells you what's happening in your logs. It is useful for developers, IT staff, customers, and anybody who has a computer. You don't really need to know anything about log files to get started. It finds problems in your files, so you can use it to make decisions about your system. Your data is always 100% secure.
+LogLens is a local, command-line Python tool that counts records in CSV log files. It allows users to count all records or filter records by log level (INFO, WARN or ERROR).
+
+This tool is designed for undergraduate computing students and new technical interns who are familiar with basic CSV files and terminal usage.
+
+The tool process CSV files locally without modifying or transmitting it outside the user's computer.
 
 ## Requirements and things
 
