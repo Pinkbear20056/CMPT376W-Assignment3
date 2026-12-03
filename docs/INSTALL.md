@@ -1,18 +1,20 @@
-# How to install LogLens and use it
+# LogLens Guide - Installation & Use
+
+## Introduction
 
 These instructions are for undergraduate computing students and new technical interns who understand basic CSV files and have used a terminal, but have not used LogLens. They might not work the same way on every machine, so read through them and do what they say.
 
-## Things you need
+## Requirements
 
 * **Python 3.10 or newer.**
 * A CSV file containing logs from your computer or a work system.
 * Does **not** require `pip install`
 
-## Getting the program
+## How to download LogLens
 
 Get LogLens from the GitHub website. Look for the green button and download a ZIP. Then extract it. Make sure you locate the file in the right place, because you will need the path later. Once everything is done, you run the LogLens.
 
-## Running a check
+## Running LogLens
 
 First, take a CSV file from your logging system and put it in the project directory. It needs the columns `timestamp`, `level`, and `message` or the tool might fail. 
 
