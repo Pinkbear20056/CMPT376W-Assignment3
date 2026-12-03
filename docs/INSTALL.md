@@ -4,8 +4,9 @@ These instructions are for undergraduate computing students and new technical in
 
 ## Things you need
 
-* Python 3.10 or newer.
+* **Python 3.10 or newer.**
 * A CSV file containing logs from your computer or a work system.
+* Does **not** require `pip install`
 
 ## Getting the program
 
@@ -13,12 +14,24 @@ Get LogLens from the GitHub website. Look for the green button and download a ZI
 
 ## Running a check
 
-First, take a CSV file from your logging system and put it in the project directory. It needs the columns `timestamp`, `level`, and `message` or the tool might fail. Running it is easy:
+First, take a CSV file from your logging system and put it in the project directory. It needs the columns `timestamp`, `level`, and `message` or the tool might fail. 
+
+Running it is easy:
 
 `python loglens.py --file data/sample_logs.csv --level ERROR`
 
-For your own files, type `python loglens.py --file /Users/alex/Desktop/system-log.csv --level ERROR`. This will print results when the analysis is over. You can find the example data in the project somewhere.
+Expected result:
+
+`Records matching ERROR: 2`
+
+For your own files:
+
+`python loglens.py --file /Users/alex/Desktop/system-log.csv --level ERROR`
+
+This will print results when the analysis is over. You can find the example data in the project somewhere.
 
 ## Problems and fixes
 
-If you see a "file not found" error, make sure your files are in the right path and right name. If the software complains about the CSV, there might be unmatch with the CSV file column headers. If none of this works, please read the instruction again and try step by steps. Issues that still remain could be solved by opening a public GitHub issue without attaching your entire original CSV and the team will investigate for you. 
+If you see a "file not found" error, make sure your files are in the right path and right name. If the software complains about the CSV, there might be unmatch with the CSV file column headers. 
+
+If none of this works, please read the instruction again and try step by steps. Issues that still remain could be solved by opening a public GitHub issue without attaching your entire original CSV and the team will investigate for you. 
