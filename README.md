@@ -14,7 +14,7 @@ Before using LogLens, ensure that you have:
 - A terminal or command-line tool to run Python commands.
 - A CSV log file containing the required columns: `timestamp`, `level` and `message`.
 
-LogLens uses only Python standard library. No additional packages/libraries required.
+LogLens uses only Python standard library. No pip install or third-party dependencies are needed.
 
 ## Get started
 
