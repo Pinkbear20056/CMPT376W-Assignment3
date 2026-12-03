@@ -6,9 +6,15 @@ This tool is designed for undergraduate computing students and new technical int
 
 The tool process CSV files locally without modifying or transmitting it outside the user's computer.
 
-## Requirements and things
+## Requirements
 
-You need Python. Most computers already have it, and version 3.6 or later should be good enough. It works on Windows, Mac, and Linux. Other than that, there is not much to know.
+Before using LogLens, ensure that you have:
+
+- Python 3.10 or newer installed on your computer.
+- A terminal or command-line tool to run Python commands.
+- A CSV log file containing the required columns: `timestamp`, `level` and `message`.
+
+LogLens uses only Python standard library. No additional packages/libraries required.
 
 ## Get started
 
