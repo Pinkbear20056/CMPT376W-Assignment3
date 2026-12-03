@@ -90,6 +90,14 @@ or
 python loglens.py -h
 ```
 
-## Questions
+## Questions and Support
 
-If something doesn't work, just contact the developers or create an issue. Make sure you describe the problem so somebody can help. This is a basic tool, so the instructions should be pretty obvious.
+If you encounter problems while downloading LogLens, check the [Installation Guide](docs/INSTALL.md) for detailed seetup instructions.
+
+If the problem persists, open an issue in the GitHub repository's **Issues** tab. When reporting an issue, include:
+- A brief description you encounted.
+- The command you ran.
+- Any error messages you received.
+- A minimal example, if needed, with sensitive information removed.
+
+**Privacy Note:** Do not upload or share log files containing sensitive information in public GitHub Issues. Remove personal or confidential data from any examples before posting.
