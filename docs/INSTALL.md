@@ -36,4 +36,4 @@ This will print results when the analysis is over. You can find the example data
 
 If you see a "file not found" error, make sure your files are in the right path and right name. If the software complains about the CSV, there might be unmatch with the CSV file column headers. 
 
-If none of this works, please read the instruction again and try step by steps. Issues that still remain could be solved by opening a public GitHub issue without attaching your entire original CSV and the team will investigate for you. 
+If none of this works, please read the instruction again and try step by step. Issues that still remain could be solved by opening a public GitHub issue without attaching your entire original CSV and the team will investigate for you. 
